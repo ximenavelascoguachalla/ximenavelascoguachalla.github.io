@@ -1,0 +1,38 @@
+---
+title: "Publications"
+body-classes: publications-page
+---
+
+## Peer-Reviewed Journal Articles
+
+1.  [**“Shifting Political Cycles: Presidential Elections in Bolivia 2025.”**](https://revistas.onpe.gob.pe/index.php/elecciones/article/view/425) (2026) — *Revista Elecciones* 25(31): e3105.
+
+2.  [**“Activists, Parties, and the Expansion of Trans Rights in Bolivia.”**](https://jcp.gc.cuny.edu/2024/04/05/volume-56-issue-3/) (2024) — *Comparative Politics* 56(3): 321–343. With Callan Hummel.
+
+3.  [**“Reluctant Entrepreneurs, Informality, and Micro-Businesses in Bolivia's Transgender Community.”**](http://www.scielo.org.bo/scielo.php?pid=S2074-47062024000200011&script=sci_abstract&tlng=en) (2024) — *Revista Latinoamericana de Desarrollo Económico* 42: 11–42. With Callan Hummel and Luna A. Humerez Aquino.
+
+4.  [**“Legitimacy and Policy During Crises: Subnational COVID-19 Responses in Bolivia.”**](https://www.cambridge.org/core/journals/perspectives-on-politics/article/legitimacy-and-policy-during-crises-subnational-covid19-responses-in-bolivia/B3A95650BD9A6FDF1CC3BE07F7E7460C) (2022) — *Perspectives on Politics*. With Callan Hummel, Jami Nelson-Nuñez, and Carew Boulding.
+
+5.  [**“When Does Competitive Authoritarianism Take Root?”**](https://muse.jhu.edu/article/797786) (2021) — *Journal of Democracy* 32(3): 63–77. With Callan Hummel, Sam Handlin, and Amy Erica Smith.
+
+6.  [**“Crisis Doble: Bolivia in 2020.”**](http://ojs.uc.cl/index.php/rcp/article/view/40305) (2021) — *Revista de Ciencia Política* 41(2). With Callan Hummel, Jami Nelson-Nuñez, and Carew Boulding.
+
+7.  [**“Poverty, Precarious Work, and the COVID-19 Pandemic: Lessons from Bolivia.”**](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(21)00001-2/fulltext) (2021) — *The Lancet Global Health* 9(5): e579–e581. With Callan Hummel, Felicia Marie Knaul, Michael Touchton, Jami Nelson-Nuñez, and Carew Boulding.
+
+8.  [**“Deprivation in the Midst of Plenty: Citizen Polarization and Political Protest.”**](https://www.cambridge.org/core/journals/british-journal-of-political-science/article/deprivation-in-the-midst-of-plenty-citizen-polarization-and-political-protest/08100187689C3F1C6E5CE88FD7CFE352) (2020) — *British Journal of Political Science* 50: 1–17. With John D. Griffin and Chad Kiewiet de Jonge.
+
+9.  [**“Can We Explain Regime Type Differences If Citizens Don't Vote Based on Foreign Economic Policy?”**](https://academic.oup.com/fpa/article-abstract/16/3/492/5550199) (2020) — *Foreign Policy Analysis* 16(3): 492–503. With David H. Bearce.
+
+10. [**“Is the Informal Sector Politically Different? (Null) Answers from Latin America.”**](https://www.sciencedirect.com/science/article/abs/pii/S0305750X17303066) (2018) — *World Development* 102: 170–182. With Andy Baker.
+
+## Book Chapters and Reference Works
+
+1.  [**“Bolivia.”**](https://doi.org/10.1016/B978-0-443-40449-8.00002-1) (2026) — In *Reference Module in Social Sciences*. Elsevier. With Callan Hummel.
+
+2.  [**“Decentralization, State Capacity, and Inequality: Explaining COVID-19 Outcomes in Bolivia.”**](https://academic.oup.com/book/59754/chapter/508147521) (2025) — In Rachel M. Gisselquist and Andrea Vaccaro (eds.), *How States Respond to Crisis: Pandemic Governance Across the Global South*. Oxford University Press. With Callan Hummel, Jami Nelson-Nuñez, and Carew Boulding.
+
+3.  [**“Behavioral Consequences of Corruption: Protest.”**](https://www.elgaronline.com/edcollchap/book/9781803923246/book-part-9781803923246-37.xml) (2024) — In *Handbook on Gender and Corruption in Democracies*. Edward Elgar, pp. 338–358. With Karolina Mathesová.
+
+## Book Reviews
+
+1.  [**Review of *None of the Above: Protest Voting in Latin American Democracies*, by Mollie J. Cohen.**](https://revistas.usal.es/cuatro/index.php/1852-9003/article/view/32160) (2025) — *Revista Latinoamericana de Opinión Pública* 14: e32160.

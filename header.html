@@ -1,0 +1,46 @@
+<div class="site-identity">
+<a class="language-switch" id="language-switch" href="index-es.html">Español</a>
+
+  <div class="site-name">
+    V. Ximena Velasco-Guachalla
+  </div>
+
+<div class="site-credentials">
+  <div>
+    Assistant Professor
+    <span class="credential-dot">·</span>
+    Department of Government
+    <span class="credential-dot">·</span>
+    University of Essex
+  </div>
+
+  <div class="permanency">
+    <em>Academic permanency (UK equivalent of tenure)</em>
+  </div>
+
+</div>
+
+  <nav class="custom-nav">
+    <a href="index.html">Home</a>
+    <a href="research.html">Research</a>
+    <a href="publications.html">Publications</a>
+    <a href="teaching.html">Teaching &amp; Mentoring</a>
+    <a href="engagement.html">Engagement</a>
+    <a href="cv.html">CV</a>
+  </nav>
+
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const languageSwitch = document.getElementById("language-switch");
+  const currentPage = window.location.pathname;
+
+  if (currentPage.endsWith("index-es.html")) {
+    languageSwitch.textContent = "English";
+    languageSwitch.href = "index.html";
+  } else {
+    languageSwitch.textContent = "Español";
+    languageSwitch.href = "index-es.html";
+  }
+});
+</script>

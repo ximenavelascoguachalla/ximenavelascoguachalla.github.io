@@ -1,0 +1,41 @@
+---
+title: ""
+body-classes: home-page
+---
+
+::: {.home-intro}
+
+::: {.home-photo}
+
+<div class="home-photo-crop">
+<img src="images/ximena-portrait.png" alt="V. Ximena Velasco-Guachalla">
+</div>
+
+<div class="home-contact">
+<a href="mailto:vv20291@essex.ac.uk">vv20291@essex.ac.uk</a><br>
+Oficina 5.008<br>
+Horario de oficina: miércoles, 10:00–12:00, o con cita previa<br>
+<a href="https://orcid.org/0000-0003-2066-830X">ORCID: 0000-0003-2066-830X</a>
+</div>
+
+:::
+
+::: {.home-text}
+
+::: {.home-fields}
+Política Comparada · Comportamiento Político · América Latina
+:::
+
+Soy politóloga comparativista. Mi investigación explora cómo las personas se relacionan con las instituciones democráticas y qué hacen cuando estas instituciones no responden a sus demandas. Me interesan especialmente la protesta política y la legitimidad democrática, las formas en que comunidades históricamente marginadas buscan una mayor inclusión política y los procesos mediante los cuales las sociedades reconstruyen la confianza y las relaciones políticas después de un conflicto.
+
+Gran parte de mi investigación se desarrolla en América Latina, con especial atención a Bolivia y Colombia. Mis proyectos actuales examinan la protesta y la legitimidad democrática, la participación política indígena y la reforma institucional, y la confianza y la reintegración después de un conflicto.
+
+Mi investigación combina encuestas, experimentos, bases de datos originales, entrevistas y trabajo de campo, y ha sido publicada en *Perspectives on Politics*, *British Journal of Political Science*, *Comparative Politics*, *Journal of Democracy* y *World Development*.
+
+::: {.home-links}
+<a href="research.html">Research</a> · <a href="publications.html">Publications</a> · <a href="cv.html">CV</a>
+:::
+
+:::
+
+:::
