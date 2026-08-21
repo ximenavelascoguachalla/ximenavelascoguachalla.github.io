@@ -1,8 +1,10 @@
 project:
   type: website
 
-website: {}
-  
+website:
+  title: "V. Ximena Velasco-Guachalla"
+  description: "Academic website of V. Ximena Velasco-Guachalla, a comparative political scientist researching political behaviour, democratic institutions, protest, political inclusion, and Latin America."
+  site-url: "https://ximenavelascoguachalla.github.io"
 
 format:
   html:
@@ -14,4 +16,3 @@ format:
     include-before-body: header.html
 
 editor: visual
-
