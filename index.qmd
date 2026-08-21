@@ -3,22 +3,16 @@ title: ""
 body-classes: home-page
 ---
 
-:::::::: home-intro
-::: {.home-photo}
-
-<div class="home-photo-crop">
-<img src="images/ximena-portrait.png" alt="V. Ximena Velasco-Guachalla">
-</div>
-
-<div class="home-contact">
-<a href="mailto:vv20291@essex.ac.uk">vv20291@essex.ac.uk</a><br>
-Office 5.008<br>
-Office hours: Wednesdays, 10:00–12:00, or by appointment<br>
-<a href="https://orcid.org/0000-0003-2066-830X">ORCID: 0000-0003-2066-830X</a>
-</div>
-
+::::::::: home-intro
+::::: home-photo
+::: home-photo-crop
+<img src="images/ximena-portrait.png" alt="V. Ximena Velasco-Guachalla"/>
 :::
 
+::: home-contact
+<a href="mailto:vv20291@essex.ac.uk">vv20291\@essex.ac.uk</a><br> Office 5.008<br> Office hours: Wednesdays, 10:00–12:00, or by appointment<br> <a href="https://orcid.org/0000-0003-2066-830X">ORCID: 0000-0003-2066-830X</a>
+:::
+:::::
 
 ::::: home-text
 ::: home-fields
@@ -35,4 +29,4 @@ My research combines surveys, experiments, original datasets, interviews, and fi
 <a href="research.html">Research</a> · <a href="publications.html">Publications</a> · <a href="cv.html">CV</a>
 :::
 :::::
-::::::::
+:::::::::
