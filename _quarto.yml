@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - google42abcd2d6e74163f.html
 
 website:
   title: "V. Ximena Velasco-Guachalla"
